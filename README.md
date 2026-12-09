@@ -1,5 +1,7 @@
+
+
 <h1 align="left">
-  Hey <img src="https://emojis.slackmojis.com/emojis/images/1577305505/7373/hand_wave.gif?1577305505" width="50" />  I'm Ahmed Mohamed
+  Hi, I'm Ahmed Mohamed <img src="https://emojis.slackmojis.com/emojis/images/1577305505/7373/hand_wave.gif?1577305505" width="50" /> 
 </h1>
 
 <h3 align="left">Full-Stack Web Developer | Angular & NestJS</h3>
